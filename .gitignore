@@ -1,0 +1,27 @@
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+*.bam
+*.bai
+*.sam
+*.cram
+*.vcf
+*.vcf.gz
+*.fa
+*.fasta
+*.fai
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+__pycache__/
+.env
+
+# Exclude raw data and reference files
+data/
+
+# Exclude MultiQC supporting data
+results/reports/multiqc_data/
